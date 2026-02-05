@@ -3494,7 +3494,7 @@ function CS52QX(cnt){
 // clash vless type ,2026-01-07
 function CVL2QX(cnt){
   tag = "tag="+cnt.name.replace(/\\U.+?\s{1}/gi," ").replace(/(\"|\')/gi,"")
-  ipt = cnt.server+":"+cnt.port
+  ipt = `[${cnt.server}]:${cnt.port}`
   pwd = "password=" + cnt.uuid
   mtd = "method=none" //cnt.cipher
   udp = cnt.udp ? "udp-relay=true" : "udp-relay=false"
